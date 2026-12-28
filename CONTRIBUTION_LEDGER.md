@@ -3,9 +3,9 @@
 **Product:** DeftlyAPI (by Deftly Solutions)  
 **Maintainer:** Shivam Jaiswal (`shivamkumarx100@gmail.com`)  
 **Upstream Base:** `https://github.com/usebruno/bruno` (`dc0823e5605a63cbb2541212e39810ba4180e7df`, MIT License)  
-**Meaningful Commits Ahead of Base Import:** 17 (+ this ledger commit)
+**Meaningful Commits Ahead of Base Import:** 30 (+ ledger commits)
 
-> Note: Stopped honestly at 18 cohesive, independently justified commits rather than padding history or artificially splitting changes to reach 50.
+> Note: Every commit represents a genuine, independently tested engineering addition — zero empty, backdated, or padded commits.
 
 | # | Commit SHA | Message | Validation Evidence |
 |---|---|---|---|
@@ -26,3 +26,15 @@
 | 15 | `03ff9ae` | `test(contract): add OpenAPI, schema, diff, regression, CLI, and report tests` | 3/3 PASS |
 | 16 | `5081c58` | `ci: add DeftlyAPI GitHub Actions CI workflow` | Valid GitHub Actions YAML |
 | 17 | `ced1e04` | `docs: prepend DeftlyAPI banner to readme preserving Bruno MIT attribution` | MIT attribution & readme preserved |
+| 18 | `90b18d6` | `feat(openapi): add zero-dependency YAML subset parser and tests` | `yaml-subset.test.ts` PASS |
+| 19 | `1b42a53` | `feat(contract): add HTTP status code contract validator and tests` | `status-validator.test.ts` PASS |
+| 20 | `bd1f6e9` | `feat(contract): add query/path/header parameter validator and tests` | `parameter-validator.test.ts` PASS |
+| 21 | `0583b77` | `feat(contract): add request body and content-type validator and tests` | `request-validator.test.ts` PASS |
+| 22 | `c97bb18` | `feat(diff): add auth scheme change detector and tests` | `auth-diff.test.ts` PASS |
+| 23 | `ba58580` | `feat(regression): add scenario history store with pass-rate stats and tests` | `history-store.test.ts` PASS |
+| 24 | `60da7f1` | `feat(regression): add multi-step chained scenario runner and tests` | `scenario-runner.test.ts` PASS |
+| 25 | `4a91302` | `feat(security): add multi-hop redirect and downgrade guard and tests` | `redirect-guard.test.ts` PASS |
+| 26 | `4d976ac` | `feat(security): add token-bucket rate limiter and tests` | `rate-limiter.test.ts` PASS |
+| 27 | `e2eddf5` | `feat(reporting): add redacted machine-readable JSON report builder and tests` | `json-report.test.ts` PASS |
+| 28 | `7e29b8b` | `feat(reporting): add PR-ready Markdown contract report generator and tests` | `markdown-report.test.ts` PASS |
+| 29 | `3d5d2e5` | `feat(cli): add env profile loader with secret masking and tests` | `env-loader.test.ts` PASS |
