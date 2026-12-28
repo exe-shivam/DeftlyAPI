@@ -1,3 +1,23 @@
+# DeftlyAPI — by Deftly Solutions
+
+> **Local-first API development, contract testing & regression validation platform**, built on the open-source **MIT-licensed** [Bruno](https://github.com/usebruno/bruno) repository (commit `dc0823e5605a63cbb2541212e39810ba4180e7df`, © 2022 Anoop M D, Anusree P S and Contributors).
+>
+> DeftlyAPI is maintained by **Shivam Jaiswal / Deftly Solutions** and does **not** redistribute proprietary Bruno binaries, copy private features, or imply Bruno endorsement.
+>
+> See [PROVENANCE.md](PROVENANCE.md), [ATTRIBUTION.md](ATTRIBUTION.md), [LICENSE_AUDIT.md](LICENSE_AUDIT.md), [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md), [SECURITY.md](SECURITY.md), [ARCHITECTURE.md](ARCHITECTURE.md), [DEPLOYMENT.md](DEPLOYMENT.md), and [CONTRIBUTION_LEDGER.md](CONTRIBUTION_LEDGER.md).
+
+### DeftlyAPI Modules (`packages/deftly-api/`, MIT, zero external npm dependencies)
+- **`openapi/`** — OpenAPI 3.0 & 3.1 importer preserving raw specs, endpoints, params, schemas & auth.
+- **`contract/`** — JSON Schema validator (types, required, optional, `additionalProperties`, enums, formats).
+- **`diff/`** — Breaking-change detector (`breaking`, `potentially-breaking`, `non-breaking`, `informational`).
+- **`regression/`** — Status, header, JSONPath & latency assertions with automatic secret redaction.
+- **`security/`** — SSRF/IPv4/IPv6 URL guard, DNS rebinding guard, credential redactor, import file validator.
+- **`reporting/`**, **`cli/`**, **`web/`** — XSS-safe HTML reports, CI quality gate, CLI diff validator, accessible local-first dashboard.
+
+---
+
+## Upstream Bruno README
+
 <br />
 <img src="assets/images/logo-transparent.png" width="80"/>
 
